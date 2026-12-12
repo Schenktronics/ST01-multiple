@@ -48,7 +48,7 @@ You only need the basics for this kit:
 The jig is a 3D-printable block that holds the eight jacks and the button square and centered while you solder them, in place of the faceplate. Download [ST-01_Solder_Jig.stl](../hardware/jig/ST-01_Solder_Jig.stl) and print it in PLA, pockets facing up, with no supports. It fits the jacks supplied in the kit; panel-mount style jacks won't fit it.
 
 1. Take the nuts off the jacks, and leave the cap off the button.
-2. Push the button and all eight jacks into the front of the PCB, as in Steps 1 and 3. Don't solder anything yet.
+2. Insert the button and all eight jacks into the front of the PCB, as in Steps 1 and 3. Don't solder anything yet.
 3. Lower the jig over the parts, pockets down, with the end engraved "J1" over J1. Wiggle it until every jack and the button seat into their pockets.
 4. Turn the whole stack over so the jig sits on the bench and the back of the PCB faces up.
 5. Solder all 30 joints. The board sits 4 mm above the jig, so the plastic stays clear of the iron.
@@ -58,7 +58,7 @@ Then fit the button cap (Step 2), fit the faceplate and nuts (Step 3), and snug 
 
 ## Step 1: Solder the switch
 
-1. Push the switch's six pins into the SW1 footprint from the front of the PCB. It fits either way round: the footprint is wired symmetrically.
+1. Insert the switch's six pins into the SW1 footprint from the front of the PCB. It fits either way round: the footprint is wired symmetrically.
 2. Hold it flat against the board and square to it, then solder one pin from the back.
 3. Check that the switch is still flat and straight. If it isn't, reheat that pin and straighten it.
 4. Solder the other five pins. Don't linger on them, so the plastic body doesn't overheat.
@@ -74,7 +74,7 @@ Press the cap onto the switch plunger, then push the button a few times to check
 ## Step 3: Fit the jacks and faceplate
 
 1. Take the nuts off the jacks and set them aside.
-2. Push all eight jacks into J1-J8 from the front of the PCB. Make sure each one sits flat with all three legs through their holes. Don't solder them yet.
+2. Insert all eight jacks into J1-J8 from the front of the PCB. Make sure each one sits flat with all three legs through their holes. Don't solder them yet.
 3. Lower the faceplate over the jacks. The "Multiple" label goes at the top, next to J1, and the button goes through the bigger hole between the two banks.
 4. Rubber bands or small spring clips can be helpful to hold the faceplate and the board together while you work.
 5. Put the nuts back on and hand-tighten them for now.
