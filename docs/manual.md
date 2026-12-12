@@ -40,7 +40,7 @@ The button latches: push it once and it stays in, push it again and it pops back
 
 The button also works as a live mute. Patch a signal into Bank A and take it out of Bank B, and the button turns it on and off. Hit it in time with the music to drop a part in and out, mute a modulation source, or cut a clock or gate stream.
 
-You can still use the rest of the module as a multiple while you do this. The other jacks in Bank A always carry the signal; the jacks in Bank B only carry it while the button is in.
+You can still use the rest of the module as a multiple while you do this. The other jacks in Bank A always carry the signal. The jacks in Bank B only carry it while the button is in.
 
 With the button out, the Bank B jacks aren't connected to anything, so whatever's patched from them gets no signal. The switch cuts hard, so on audio you may hear a click.
 
@@ -50,7 +50,7 @@ None of the jacks are inputs or outputs. They're just wired together, so any jac
 
 ## Patch examples
 
-Each drawing shows the module sending the signal on the left and the modules receiving it on the right. Any jack in a bank will work, the drawings just use the first free ones.
+Each drawing shows the module sending the signal on the left and the modules receiving it on the right. Any jack in a bank will work. The drawings just use the first free ones.
 
 ### One clock to four modules
 
@@ -81,13 +81,13 @@ With the button out, you have two independent mults. Here Bank A sends a clock t
 - **One output per bank.** Two module outputs patched into the same bank (or into both banks with the button in) are shorted together. Most Eurorack outputs have protection resistors and will survive it, but what comes out is a mess of the two signals. It's the most common mistake people make with a multiple.
 - **Pitch CV (V/oct).** A passive mult has no buffer. Most inputs are high impedance, so the load is small, but spreading one pitch CV across several oscillators can drop the voltage slightly and leave them a little out of tune. If tuning is critical, use a buffered multiple.
 - **Audio and gates** go through a passive multiple just fine.
-- **Grounds.** The sleeves of all eight jacks are always wired together, regardless of whether the button is pressed or not.
+- **Grounds.** The sleeves of all eight jacks are always wired together, whether the button is in or out.
 
 ## Installation
 
 1. Turn your case off. This module doesn't need power, but you shouldn't be working in a powered case anyway.
 2. Put the module in any free 3HP space. There's no ribbon cable to connect.
-3. Fix it in place with two M3 rack screws. Don't overtighten them.
+3. Secure it with two M3 rack screws. Don't overtighten them.
 
 ## Circuit
 

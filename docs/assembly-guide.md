@@ -1,6 +1,6 @@
 # ST-01 Multiple: Assembly Guide
 
-This kit takes about 20-30 minutes and 30 solder joints. There are no polarized parts, and nothing to get backwards except which side of the board the parts go on, so it makes a good first Eurorack build.
+This kit has 30 solder joints and takes about 20-30 minutes to build. There are no polarized parts, and the only thing you can get backwards is which side of the board the parts go on, so it makes a good first Eurorack build.
 
 <img src="images/outline-bare-parts.svg" alt="The faceplate and the bare PCB, before assembly" width="260">
 
@@ -36,7 +36,7 @@ Check your kit against this list before you start (full details in the [BOM](BOM
 You only need the basics for this kit:
 
 - Touch the iron to the pad and the pin at the same time, then feed solder into the joint, not onto the iron tip. A second or two is usually enough.
-- A good joint is shiny and shaped like a small cone around the pin. A dull, lumpy blob usually means the pad didn't get hot enough; reheat it, use some flux, and add a touch more solder if necessary.
+- A good joint is shiny and shaped like a small cone around the pin. A dull, lumpy blob usually means the pad didn't get hot enough. Reheat it, use some flux, and add a touch more solder if necessary.
 - Keep the tip clean and lightly tinned. Wipe it on a damp sponge or brass wool between joints.
 - Remember that solder flows toward the heat.
 - Leaded solder (63/37 or 60/40 tin/lead) is easier to learn with than lead-free: it melts at a lower temperature and flows more easily. Lead-free works fine too, with a slightly hotter iron. Use whichever you prefer.
@@ -45,7 +45,7 @@ You only need the basics for this kit:
 
 ## Building with the solder jig (optional)
 
-The jig is a 3D-printable block that holds the eight jacks and the button square and centered while you solder them, in place of the faceplate. Download [ST-01_Solder_Jig.stl](../hardware/jig/ST-01_Solder_Jig.stl) and print it in PLA, pockets facing up, with no supports. It fits the jacks supplied in the kit; panel-mount style jacks won't fit it.
+The jig is a 3D-printable block that holds the eight jacks and the button square and centered while you solder them, in place of the faceplate. Download [ST-01_Solder_Jig.stl](../hardware/jig/ST-01_Solder_Jig.stl) and print it in PLA, pockets facing up, with no supports. It fits the jacks supplied in the kit. Panel-mount style jacks won't fit it.
 
 1. Take the nuts off the jacks, and leave the cap off the button.
 2. Insert the button and all eight jacks into the front of the PCB, as in Steps 1 and 3. Don't solder anything yet.
@@ -58,10 +58,10 @@ Then fit the button cap (Step 2), fit the faceplate and nuts (Step 3), and snug 
 
 ## Step 1: Solder the switch
 
-1. Insert the switch's six pins into the SW1 footprint from the front of the PCB. It fits either way round: the footprint is wired symmetrically.
+1. Insert the switch's six pins into the SW1 footprint from the front of the PCB. It fits either way around: the footprint is wired symmetrically.
 2. Hold it flat against the board and square to it, then solder one pin from the back.
 3. Check that the switch is still flat and straight. If it isn't, reheat that pin and straighten it.
-4. Solder the other five pins. Don't linger on them, so the plastic body doesn't overheat.
+4. Solder the other five pins. Don't linger on them, or the plastic body may overheat.
 
 <img src="images/assembly-1-switch.svg" alt="Front of the PCB with the SW1 position highlighted, and the back of the PCB with the six switch pins highlighted" width="640">
 
@@ -99,7 +99,7 @@ Look over every joint before moving on. Each should be shiny and cone-shaped, wi
 
 ## Step 5: Test
 
-Set your multimeter to continuity mode. No power is needed. The tip contact is the one that touches the tip of a plugged-in cable; the easiest way to test is to plug in two patch cables and probe their plugs.
+Set your multimeter to continuity mode. No power is needed. The easiest way to reach a jack's tip and sleeve is to plug in a patch cable and probe its plug.
 
 | Test | Expected result |
 |------|-----------------|
@@ -112,7 +112,7 @@ Set your multimeter to continuity mode. No power is needed. The tip contact is t
 
 ## Step 6: Install
 
-Mount the module in your case with two M3 screws. How to use it is in the [User Manual](manual.md).
+Mount the module in your case with two M3 screws. The [User Manual](manual.md) explains how to use it.
 
 <img src="images/outline-iso-top-left.svg" alt="Assembled module, isometric view" width="160">
 
